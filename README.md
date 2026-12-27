@@ -10,8 +10,6 @@ a zero-copy circular-buffer append strategy. A single `Pe3do` 3D chart, Direct2D
 
 ---
 
-> **Found ProEssentials through this repo?** Use code **GITHUB15_OCT31** at checkout for 15% off your first license.
->
 > Thanks for sharing — every share and star helps another engineer find this repo.
 
 ---
