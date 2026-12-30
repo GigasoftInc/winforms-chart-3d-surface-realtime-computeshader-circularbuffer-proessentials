@@ -63,6 +63,8 @@ WPF `Window` + `DispatcherTimer`.
 
 ➡️ WPF version: [wpf-3d-surface-realtime-computeshader-proessentials](https://github.com/GigasoftInc/wpf-3d-surface-realtime-computeshader-proessentials)
 
+- [React real-time 3D surface](https://github.com/GigasoftInc/react-realtime-3d-surface-spectrogram-webgpu-proessentials), the same flight live in the browser, with waves and sound
+
 ---
 
 ## Data file — `terrain2.bin`
